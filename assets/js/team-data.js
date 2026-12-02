@@ -18,13 +18,13 @@ const COABILITY_TEAM = [
   {
     id: "hesham-katabi",
     name: "Hesham Katabi",
-    role: "Co-Founder & Strategy",
+    role: "Director of Research & Development",
     initials: "HK",
     avatarColor: "from-cyan-600 to-sky-400",
-    image: null,
-    shortTeaser: "Driving organizational vision, accessibility standards, and community co-design.",
-    bio: "Committed to bridging technology innovation with human empathy. Leads CoAbility's organizational initiatives, ensuring that every assistive tool is developed alongside families and therapists to deliver direct, meaningful, and accessible quality-of-life improvements.",
-    focusTags: ["Product Strategy", "Community Co-Design", "Accessibility"],
+    image: "assets/images/team/hesham-katabi.jpg",
+    shortTeaser: "Leading research, prototype design, and development of innovative and accessible assistive technologies.",
+    bio: "Hesham is a fourth-year Bioengineering student at the University of Washington specializing in Data Science and Machine Learning, with aspirations of pursuing a career in medicine. He is involved in cardiothoracic surgery research and medical device development, with a particular interest in bridging the gap between engineering and patient care. He also works as a medical assistant in sports and spine medicine, where his clinical experiences have strengthened his passion for improving healthcare accessibility. As Director of Research and Development at CoAbility, Hesham oversees the design, development, and refinement of prototypes, focusing on creating innovative, accessible, and affordable assistive technologies. In his free time, he enjoys playing sports, cooking, traveling, and exploring new places with friends and family.",
+    focusTags: ["Bioengineering & Medicine", "Medical Device Innovation", "Research & Development"],
     linkedin: "https://www.linkedin.com/"
   },
   {

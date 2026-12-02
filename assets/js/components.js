@@ -142,9 +142,13 @@ function renderTeamCardsIfEmpty() {
     <article class="bg-white rounded-2xl border border-slate-200/80 p-6 md:p-8 flex flex-col justify-between interactive-card shadow-sm hover:shadow-md transition-all">
       <div>
         <div class="flex items-center gap-4 mb-6">
-          <div class="w-16 h-16 rounded-2xl bg-gradient-to-br ${member.avatarColor || 'from-blue-600 to-cyan-500'} flex items-center justify-center text-white text-xl font-bold shadow-md shadow-blue-500/10 flex-shrink-0" aria-hidden="true">
-            ${member.initials || 'CA'}
-          </div>
+          ${member.image ? `
+            <img src="${member.image}" alt="${member.name}" class="w-16 h-16 rounded-2xl object-cover shadow-md shadow-blue-500/10 flex-shrink-0" style="object-position: 50% 25%;">
+          ` : `
+            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br ${member.avatarColor || 'from-blue-600 to-cyan-500'} flex items-center justify-center text-white text-xl font-bold shadow-md shadow-blue-500/10 flex-shrink-0" aria-hidden="true">
+              ${member.initials || 'CA'}
+            </div>
+          `}
           <div>
             <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-medium bg-blue-50 text-blue-700 border border-blue-100 mb-1">
               ${member.role}
