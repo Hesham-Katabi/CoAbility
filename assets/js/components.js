@@ -21,14 +21,21 @@ function initFlipCards() {
     const flipBtn = card.querySelector('.flip-toggle-btn');
     const backBtn = card.querySelector('.flip-back-btn');
     const frontFace = card.querySelector('.flip-card-front');
+    const backFace = card.querySelector('.flip-card-back');
+
+    const openBackFace = () => {
+      card.classList.add('flipped');
+      card.setAttribute('aria-expanded', 'true');
+      if (backFace) {
+        backFace.scrollTop = 0;
+        backFace.focus({ preventScroll: true });
+      }
+    };
 
     if (flipBtn) {
       flipBtn.addEventListener('click', (e) => {
         e.stopPropagation();
-        card.classList.add('flipped');
-        card.setAttribute('aria-expanded', 'true');
-        // Focus the back button for keyboard accessibility
-        if (backBtn) backBtn.focus();
+        openBackFace();
       });
     }
 
@@ -37,8 +44,8 @@ function initFlipCards() {
         e.stopPropagation();
         card.classList.remove('flipped');
         card.setAttribute('aria-expanded', 'false');
-        // Return focus to flip button
-        if (flipBtn) flipBtn.focus();
+        // Return focus to flip button without shifting scroll
+        if (flipBtn) flipBtn.focus({ preventScroll: true });
       });
     }
 
@@ -46,9 +53,7 @@ function initFlipCards() {
     if (frontFace) {
       frontFace.addEventListener('click', (e) => {
         if (!e.target.closest('a') && !e.target.closest('button')) {
-          card.classList.add('flipped');
-          card.setAttribute('aria-expanded', 'true');
-          if (backBtn) backBtn.focus();
+          openBackFace();
         }
       });
     }
