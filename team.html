@@ -33,9 +33,11 @@ description: "Meet the team behind CoAbility - engineers, makers, and accessibil
           <!-- Front Face: Photo & Quick Teaser -->
           <article class="flip-card-front bg-white rounded-2xl border border-slate-200/90 shadow-sm hover:shadow-lg transition-shadow flex flex-col justify-between cursor-pointer">
             <!-- Photo Container -->
-            <div class="h-64 relative bg-gradient-to-br {{ member.avatar_color | default: 'from-blue-600 to-cyan-500' }} flex flex-col items-center justify-center {% unless member.image %}p-6 {% endunless %}text-white overflow-hidden bg-grid-pattern">
+            <div class="h-64 relative bg-gradient-to-br {{ member.avatar_color | default: 'from-blue-600 to-cyan-500' }} flex flex-col items-center justify-center {% if member.image %}p-4{% else %}p-6{% endif %} text-white overflow-hidden bg-grid-pattern">
               {% if member.image %}
-                <img src="{{ member.image | relative_url }}" alt="{{ member.name }}" class="w-full h-full object-cover" style="object-position: {{ member.image_position | default: '50% 30%' }};">
+                <div class="w-44 h-52 rounded-2xl overflow-hidden border-4 border-white/95 shadow-xl bg-white/10">
+                  <img src="{{ member.image | relative_url }}" alt="{{ member.name }}" class="w-full h-full object-cover" style="object-position: {{ member.image_position | default: '50% 45%' }};">
+                </div>
               {% else %}
                 <div class="w-24 h-24 rounded-full bg-white/95 text-blue-800 flex items-center justify-center text-3xl font-extrabold shadow-lg shadow-black/10 border-4 border-white/40 mb-3" aria-hidden="true">
                   {{ member.initials }}
@@ -79,7 +81,7 @@ description: "Meet the team behind CoAbility - engineers, makers, and accessibil
               <div class="flex items-center justify-between pb-4 border-b border-slate-100 mb-4">
                 <div class="flex items-center gap-3">
                   {% if member.image %}
-                  <img src="{{ member.image | relative_url }}" alt="{{ member.name }}" class="w-10 h-10 rounded-xl object-cover shadow-sm flex-shrink-0" style="object-position: {{ member.image_position | default: '50% 25%' }};">
+                  <img src="{{ member.image | relative_url }}" alt="{{ member.name }}" class="w-10 h-10 rounded-xl object-cover shadow-sm flex-shrink-0" style="object-position: 50% 28%;">
                   {% else %}
                   <div class="w-10 h-10 rounded-xl bg-gradient-to-br {{ member.avatar_color | default: 'from-blue-600 to-cyan-500' }} text-white font-bold text-sm flex items-center justify-center shadow-sm flex-shrink-0" aria-hidden="true">
                     {{ member.initials }}

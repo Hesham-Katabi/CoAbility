@@ -21,9 +21,9 @@
   initials: "HK"
   avatar_color: "from-cyan-600 to-sky-400"
   image: "assets/images/team/hesham-katabi.jpg"
-  image_position: "50% 30%"
+  image_position: "50% 45%"
   short_teaser: "Leading research, prototype design, and development of innovative and accessible assistive technologies."
-  bio: "Hesham is a fourth-year Bioengineering student at the University of Washington specializing in Data Science and Machine Learning, with aspirations of pursuing a career in medicine. He is involved in cardiothoracic surgery research and medical device development, with a particular interest in bridging the gap between engineering and patient care. He also works as a medical assistant in sports and spine medicine, where his clinical experiences have strengthened his passion for improving healthcare accessibility. As Director of Research and Development at CoAbility, Hesham oversees the design, development, and refinement of prototypes, focusing on creating innovative, accessible, and affordable assistive technologies. In his free time, he enjoys playing sports, cooking, traveling, and exploring new places with friends and family."
+  bio: "Hesham is a fourth-year Bioengineering student at UW specializing in Data Science and Machine Learning with aspirations of pursuing medicine. He conducts cardiothoracic surgery and medical device research and works as a medical assistant in sports and spine medicine. As Director of Research & Development, he oversees prototype design and refinement to create affordable assistive technologies. Outside of school and work, he enjoys sports, cooking, traveling, and time with friends and family."
   focus_tags:
     - "Bioengineering & Medicine"
     - "Medical Device Innovation"
