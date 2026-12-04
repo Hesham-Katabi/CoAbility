@@ -54,7 +54,7 @@ const COABILITY_TEAM = [
   {
     id: "colin-sarabosing",
     name: "Colin Sarabosing",
-    role: "Public Health & Research",
+    role: "Director of Finance",
     initials: "CS",
     avatarColor: "from-blue-600 to-indigo-600",
     image: "assets/images/team/colin-sarabosing.jpg",
@@ -66,7 +66,7 @@ const COABILITY_TEAM = [
   {
     id: "emily-nong",
     name: "Emily Nong",
-    role: "Technical Projects & Hardware",
+    role: "Director of Engineering",
     initials: "EN",
     avatarColor: "from-cyan-500 to-emerald-400",
     image: "assets/images/team/emily-nong.jpg",

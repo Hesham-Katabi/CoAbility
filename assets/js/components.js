@@ -32,6 +32,12 @@ function initFlipCards() {
       }
     };
 
+    const closeBackFace = () => {
+      card.classList.remove('flipped');
+      card.setAttribute('aria-expanded', 'false');
+      if (flipBtn) flipBtn.focus({ preventScroll: true });
+    };
+
     if (flipBtn) {
       flipBtn.addEventListener('click', (e) => {
         e.stopPropagation();
@@ -42,18 +48,25 @@ function initFlipCards() {
     if (backBtn) {
       backBtn.addEventListener('click', (e) => {
         e.stopPropagation();
-        card.classList.remove('flipped');
-        card.setAttribute('aria-expanded', 'false');
-        // Return focus to flip button without shifting scroll
-        if (flipBtn) flipBtn.focus({ preventScroll: true });
+        closeBackFace();
       });
     }
 
-    // Clicking anywhere on front face triggers flip
+    // Clicking anywhere on front face flips to bio
     if (frontFace) {
       frontFace.addEventListener('click', (e) => {
         if (!e.target.closest('a') && !e.target.closest('button')) {
           openBackFace();
+        }
+      });
+    }
+
+    // Clicking anywhere on back face (except links, buttons, or text selection) flips back to photo
+    if (backFace) {
+      backFace.addEventListener('click', (e) => {
+        if (window.getSelection && window.getSelection().toString()) return;
+        if (!e.target.closest('a') && !e.target.closest('button')) {
+          closeBackFace();
         }
       });
     }

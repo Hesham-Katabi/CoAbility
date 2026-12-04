@@ -67,7 +67,7 @@
 
 - id: "colin-sarabosing"
   name: "Colin Sarabosing"
-  role: "Public Health & Research"
+  role: "Director of Finance"
   initials: "CS"
   avatar_color: "from-blue-600 to-indigo-600"
   image: "assets/images/team/colin-sarabosing.jpg"
@@ -83,7 +83,7 @@
 
 - id: "emily-nong"
   name: "Emily Nong"
-  role: "Technical Projects & Hardware"
+  role: "Director of Engineering"
   initials: "EN"
   avatar_color: "from-cyan-500 to-emerald-400"
   image: "assets/images/team/emily-nong.jpg"
