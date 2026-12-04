@@ -22,33 +22,36 @@ function initFlipCards() {
     const backBtn = card.querySelector('.flip-back-btn');
     const frontFace = card.querySelector('.flip-card-front');
     const backFace = card.querySelector('.flip-card-back');
+    const backScroll = card.querySelector('.flip-card-scroll');
 
-    const openBackFace = () => {
+    const openBackFace = (isKeyboard) => {
+      if (backScroll) backScroll.scrollTop = 0;
       card.classList.add('flipped');
       card.setAttribute('aria-expanded', 'true');
-      if (backFace) {
-        backFace.scrollTop = 0;
+      if (isKeyboard && backFace) {
         backFace.focus({ preventScroll: true });
       }
     };
 
-    const closeBackFace = () => {
+    const closeBackFace = (isKeyboard) => {
       card.classList.remove('flipped');
       card.setAttribute('aria-expanded', 'false');
-      if (flipBtn) flipBtn.focus({ preventScroll: true });
+      if (isKeyboard && flipBtn) {
+        flipBtn.focus({ preventScroll: true });
+      }
     };
 
     if (flipBtn) {
       flipBtn.addEventListener('click', (e) => {
         e.stopPropagation();
-        openBackFace();
+        openBackFace(e.detail === 0);
       });
     }
 
     if (backBtn) {
       backBtn.addEventListener('click', (e) => {
         e.stopPropagation();
-        closeBackFace();
+        closeBackFace(e.detail === 0);
       });
     }
 
@@ -56,7 +59,7 @@ function initFlipCards() {
     if (frontFace) {
       frontFace.addEventListener('click', (e) => {
         if (!e.target.closest('a') && !e.target.closest('button')) {
-          openBackFace();
+          openBackFace(false);
         }
       });
     }
@@ -66,7 +69,7 @@ function initFlipCards() {
       backFace.addEventListener('click', (e) => {
         if (window.getSelection && window.getSelection().toString()) return;
         if (!e.target.closest('a') && !e.target.closest('button')) {
-          closeBackFace();
+          closeBackFace(false);
         }
       });
     }
