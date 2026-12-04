@@ -35,7 +35,7 @@ description: "Meet the team behind CoAbility - engineers, makers, and accessibil
             <!-- Photo Container -->
             {% if member.image %}
             <div class="flex-1 w-full relative overflow-hidden bg-slate-100">
-              <img src="{{ member.image | relative_url }}?v=2" alt="{{ member.name }}" class="w-full h-full object-cover" style="object-position: {{ member.image_position | default: '50% 35%' }};">
+              <img src="{{ member.image | relative_url }}?v=3" alt="{{ member.name }}" class="w-full h-full object-cover" style="object-position: {{ member.image_position | default: '50% 35%' }};">
             </div>
             {% else %}
             <div class="flex-1 w-full relative bg-gradient-to-br {{ member.avatar_color | default: 'from-blue-600 to-cyan-500' }} flex flex-col items-center justify-center p-6 text-white overflow-hidden bg-grid-pattern">
@@ -72,7 +72,7 @@ description: "Meet the team behind CoAbility - engineers, makers, and accessibil
             <div class="flex items-center justify-between gap-2 pb-3 border-b border-slate-100 mb-3 flex-shrink-0">
               <div class="flex items-center gap-3 min-w-0">
                 {% if member.image %}
-                <img src="{{ member.image | relative_url }}?v=2" alt="{{ member.name }}" class="w-10 h-10 rounded-xl object-cover shadow-sm flex-shrink-0" style="object-position: {{ member.avatar_position | default: '50% 32%' }};">
+                <img src="{{ member.image | relative_url }}?v=3" alt="{{ member.name }}" class="w-10 h-10 rounded-xl object-cover shadow-sm flex-shrink-0" style="object-position: {{ member.avatar_position | default: '50% 32%' }};">
                 {% else %}
                 <div class="w-10 h-10 rounded-xl bg-gradient-to-br {{ member.avatar_color | default: 'from-blue-600 to-cyan-500' }} text-white font-bold text-sm flex items-center justify-center shadow-sm flex-shrink-0" aria-hidden="true">
                   {{ member.initials }}
